@@ -8,9 +8,7 @@ The Rotation City Guide is a full-stack web application that helps users find an
 
 The platform combines:
 
-- **Flask + SQLAlchemy (Backend)** for data models, authentication, and APIs  
-- **React + TypeScript (Frontend)** for interactive UI and state management  
-- Optional AI integration for future chatbot and analytics features  
+- **Flask + SQLAlchemy (Backend)** for data models, authentication, and APIs   
 
 ---
 
